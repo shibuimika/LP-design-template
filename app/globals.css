@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :focus-visible {
+    @apply outline-none ring-2 ring-primary-500 ring-offset-2;
+  }
+}
+
+@layer utilities {
+  @media (prefers-reduced-motion: reduce) {
+    .motion-safe\:transition-all {
+      transition: none !important;
+    }
+    .motion-safe\:animate-fade-in {
+      animation: none !important;
+    }
+    .motion-safe\:animate-slide-up {
+      animation: none !important;
+    }
+  }
+}
